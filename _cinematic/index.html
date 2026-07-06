@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rival Analytics — Real-time competitor intelligence</title>
+  <meta name="description" content="They move. You know. Rival Analytics watches your competitors so you don't have to." />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23070605'/%3E%3Cpath d='M30 72V28h22a14 14 0 0 1 0 28H41l17 16h-12L30 58' fill='%23FF5A1F'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__mark">R<span>/</span>A</div>
+    <div class="preloader__bar"><div class="preloader__fill" id="preloaderFill"></div></div>
+    <div class="preloader__pct" id="preloaderPct">0</div>
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__mark">RIVAL<span>&nbsp;/&nbsp;</span>ANALYTICS</div>
+    <nav class="nav__links">
+      <a href="#intel" data-nav>Intelligence</a>
+      <a href="#engine" data-nav>Engine</a>
+      <a href="#plans" data-nav>Plans</a>
+      <a href="#waitlist" class="nav__cta" data-nav>Request access</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ 01 · HERO ORBIT ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__pin">
+        <canvas class="seq-canvas" id="canvasHero" aria-hidden="true"></canvas>
+        <div class="hero__shade"></div>
+        <div class="hero__vignette"></div>
+
+        <div class="hero__content">
+          <p class="hero__eyebrow" id="heroEyebrow">Competitor intelligence</p>
+          <h1 class="hero__title" id="heroTitle" aria-label="Rival Analytics">
+            <span class="hero__line" data-track>RIVAL</span>
+            <span class="hero__line hero__line--accent" data-track>ANALYTICS</span>
+          </h1>
+          <p class="hero__sub" id="heroSub">They move. You know.</p>
+        </div>
+
+        <div class="hero__scrollcue" id="scrollCue">
+          <span>Scroll</span>
+          <div class="hero__scrollline"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 · STORY ============ -->
+    <section class="story" id="intel">
+      <div class="story__inner">
+        <p class="story__kicker reveal">01 — The premise</p>
+        <h2 class="story__statement">
+          <span class="story__ln">Real-time</span>
+          <span class="story__ln">competitor</span>
+          <span class="story__ln story__ln--accent">intelligence.</span>
+        </h2>
+        <div class="story__cols">
+          <p class="story__p reveal">Your rivals publish everything. Prices. Hires. Quiet edits to quiet pages.</p>
+          <p class="story__p reveal">We watch all of it. We distill it. You read one report and act first.</p>
+        </div>
+        <div class="story__stats">
+          <div class="story__stat reveal"><em>24/7</em><span>monitoring</span></div>
+          <div class="story__stat reveal"><em>8</em><span>rivals tracked</span></div>
+          <div class="story__stat reveal"><em>1</em><span>report. No noise.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 · MACRO FLY-THROUGH ============ -->
+    <section class="macro" id="macro">
+      <div class="macro__pin">
+        <canvas class="seq-canvas" id="canvasMacro" aria-hidden="true"></canvas>
+        <div class="macro__shade"></div>
+
+        <p class="macro__kicker">02 — The signals</p>
+
+        <div class="macro__captions">
+          <div class="macro__caption" data-step="0">
+            <h3>Price changes.</h3>
+            <p>Caught within hours, not quarters.</p>
+          </div>
+          <div class="macro__caption" data-step="1">
+            <h3>Job postings.</h3>
+            <p>Read between the lines of every hire.</p>
+          </div>
+          <div class="macro__caption" data-step="2">
+            <h3>Website updates.</h3>
+            <p>Every quiet edit, witnessed.</p>
+          </div>
+        </div>
+
+        <div class="macro__progress" aria-hidden="true">
+          <span data-dot="0"></span><span data-dot="1"></span><span data-dot="2"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 · EXPLODED ENGINEERING ============ -->
+    <section class="engine" id="engine">
+      <div class="engine__pin">
+        <canvas class="seq-canvas" id="canvasEngine" aria-hidden="true"></canvas>
+        <div class="engine__shade"></div>
+
+        <div class="engine__head">
+          <p class="engine__kicker">03 — The engine</p>
+          <h2 class="engine__title">Assembled from<br/>sharper parts.</h2>
+        </div>
+
+        <div class="engine__specs">
+          <div class="engine__spec" data-spec="0">
+            <span class="engine__specno">S·01</span>
+            <h4>WhatsApp alerts</h4>
+            <p>Intel lands where you already are.</p>
+          </div>
+          <div class="engine__spec" data-spec="1">
+            <span class="engine__specno">S·02</span>
+            <h4>Web scraping pipeline</h4>
+            <p>Every source, on schedule, without rest.</p>
+          </div>
+          <div class="engine__spec" data-spec="2">
+            <span class="engine__specno">S·03</span>
+            <h4>Companies House API</h4>
+            <p>Filings surfaced before the news cycle.</p>
+          </div>
+          <div class="engine__spec" data-spec="3">
+            <span class="engine__specno">S·04</span>
+            <h4>Claude synthesis</h4>
+            <p>Noise in. Signal out.</p>
+          </div>
+          <div class="engine__spec" data-spec="4">
+            <span class="engine__specno">S·05</span>
+            <h4>Live feed</h4>
+            <p>The moment it happens, you have it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 · PLANS ============ -->
+    <section class="plans" id="plans">
+      <div class="plans__inner">
+        <p class="plans__kicker reveal">04 — The terms</p>
+        <h2 class="plans__title reveal">Choose Your<br/><span>Intelligence Plan</span></h2>
+
+        <div class="plans__grid">
+          <article class="plan reveal" data-plan>
+            <header class="plan__head">
+              <h3>Local Intel</h3>
+              <p class="plan__price">£29<span>/mo</span></p>
+            </header>
+            <p class="plan__desc">Perfect for small businesses wanting to keep an eye on their local competition. A concise monthly report covering competitor activity, reviews, social media updates, and key business changes.</p>
+            <ul class="plan__list">
+              <li>Up to 3 competitors tracked</li>
+              <li>Monthly report</li>
+              <li>Reviews &amp; social monitoring</li>
+              <li>Website &amp; service updates</li>
+              <li>Executive summary</li>
+            </ul>
+            <a href="#waitlist" class="plan__cta" data-nav>Request access</a>
+          </article>
+
+          <article class="plan plan--featured reveal" data-plan>
+            <span class="plan__tag">Most chosen</span>
+            <header class="plan__head">
+              <h3>Professional Intel</h3>
+              <p class="plan__price">£79<span>/mo</span></p>
+            </header>
+            <p class="plan__desc">Ideal for growing businesses that need more frequent competitor monitoring. Detailed reports every two weeks, including pricing changes, marketing activity, and trend analysis.</p>
+            <ul class="plan__list">
+              <li>Up to 5 competitors tracked</li>
+              <li>Report every 2 weeks</li>
+              <li>Pricing change tracking</li>
+              <li>Marketing campaign analysis</li>
+              <li>Trend analysis</li>
+            </ul>
+            <a href="#waitlist" class="plan__cta" data-nav>Request access</a>
+          </article>
+
+          <article class="plan reveal" data-plan>
+            <header class="plan__head">
+              <h3>Strategic Intel</h3>
+              <p class="plan__price">£149<span>/mo</span></p>
+            </header>
+            <p class="plan__desc">Our most comprehensive intelligence package. Weekly competitor reports, priority alerts, strategic recommendations, and actionable insights designed to keep you ahead and surface new opportunities.</p>
+            <ul class="plan__list">
+              <li>Up to 8 competitors tracked</li>
+              <li>Weekly reports</li>
+              <li>Strategic recommendations</li>
+              <li>Action plan suggestions</li>
+              <li>Priority competitor alerts</li>
+            </ul>
+            <a href="#waitlist" class="plan__cta" data-nav>Request access</a>
+          </article>
+        </div>
+
+        <div class="plans__tablewrap reveal">
+          <table class="plans__table">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Local Intel</th>
+                <th>Professional Intel</th>
+                <th>Strategic Intel</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Price</td><td>£29/mo</td><td>£79/mo</td><td>£149/mo</td></tr>
+              <tr><td>Competitors Tracked</td><td>Up to 3</td><td>Up to 5</td><td>Up to 8</td></tr>
+              <tr><td>Report Frequency</td><td>Monthly</td><td>Every 2 Weeks</td><td>Weekly</td></tr>
+              <tr><td>Competitor Reviews Monitoring</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+              <tr><td>Social Media Monitoring</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+              <tr><td>Website &amp; Service Updates</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+              <tr><td>Pricing Change Tracking</td><td class="n">✗</td><td class="y">✓</td><td class="y">✓</td></tr>
+              <tr><td>Marketing Campaign Analysis</td><td class="n">✗</td><td class="y">✓</td><td class="y">✓</td></tr>
+              <tr><td>Trend Analysis</td><td class="n">✗</td><td class="y">✓</td><td class="y">✓</td></tr>
+              <tr><td>Strategic Recommendations</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+              <tr><td>Action Plan Suggestions</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+              <tr><td>Priority Competitor Alerts</td><td class="n">✗</td><td class="n">✗</td><td class="y">✓</td></tr>
+              <tr><td>Executive Summary</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+              <tr><td>Email Support</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 · WAITLIST ============ -->
+    <section class="waitlist" id="waitlist">
+      <div class="waitlist__inner">
+        <p class="waitlist__kicker reveal">05 — The door</p>
+        <h2 class="waitlist__title reveal">The fewer who have it,<br/><span>the more it's worth.</span></h2>
+        <p class="waitlist__sub reveal">Access is private and deliberately limited. Leave an address. We'll find you.</p>
+
+        <form class="waitlist__form reveal" id="waitlistForm" novalidate>
+          <input type="email" id="waitlistEmail" placeholder="your@company.com" required autocomplete="email" />
+          <button type="submit"><span>Join the waitlist</span></button>
+        </form>
+        <p class="waitlist__done" id="waitlistDone">Received. Stay quiet — we'll be in touch.</p>
+      </div>
+
+      <footer class="footer">
+        <div class="footer__mark">RIVAL<span>&nbsp;/&nbsp;</span>ANALYTICS</div>
+        <p>© 2026 Rival Analytics. Watch everything. Say nothing.</p>
+      </footer>
+    </section>
+
+  </main>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="js/manifest.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
