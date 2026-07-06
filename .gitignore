@@ -1,0 +1,5 @@
+.claude/
+node_modules/
+*.webp
+CLAUDE-FABLE-5.md
+rival_analytics_audit.md
